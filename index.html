@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Автомаляр-34 | Покраска и кузовной ремонт в Камышине</title>
+    <meta name="description" content="Профессиональная покраска авто, кузовной ремонт, рихтовка, полировка и антикор в Камышине. Автомаляр-34 — ул. Комсомольская 47А. Заводская технология.">
+    <meta name="keywords" content="покраска авто Камышин, кузовной ремонт Камышин, автомаляр 34, полировка авто, рихтовка, антикор, ремонт бамперов, покраска под толщиномер">
+    
+    <meta name="geo.region" content="RU-VGG" />
+    <meta name="geo.placename" content="Камышин" />
+    <meta name="geo.position" content="50.0760;45.4070" />
+    <meta name="ICBM" content="50.0760, 45.4070" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="favicon.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoBodyShop",
+      "name": "Автомаляр-34",
+      "image": "",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Комсомольская 47А",
+        "addressLocality": "Камышин",
+        "addressRegion": "Волгоградская область",
+        "postalCode": "403882",
+        "addressCountry": "RU"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 50.0760,
+        "longitude": 45.4070
+      },
+      "telephone": "+79377119511",
+      "url": "https://avtomalar34.tiiny.site",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday"
+        ],
+        "opens": "09:00",
+        "closes": "18:00"
+      },
+      "priceRange": "$$"
+    }
+    </script>
+
+    <style>
+        :root {
+            --bg-color: #121212;
+            --card-bg: #1e1e1e;
+            --accent-red: #D32F2F;
+            --accent-red-hover: #b71c1c;
+            --text-main: #ffffff;
+            --text-secondary: #b0b0b0;
+            --wa-color: #25D366;
+            --tg-color: #0088cc;
+            --vk-color: #0077FF;
+            --font-main: 'Montserrat', sans-serif;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: var(--font-main);
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        a { text-decoration: none; color: inherit; transition: 0.3s; }
+        ul { list-style: none; }
+
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        .section-padding { padding: 80px 0; }
+        
+        h2 {
+            font-size: 2.5rem;
+            font-weight: 800;
+            text-align: center;
+            margin-bottom: 50px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        h2 span { color: var(--accent-red); }
+
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 50px;
+            font-weight: 700;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+
+        .btn-wa { background: var(--wa-color); color: #fff; }
+        .btn-wa:hover { background: #1ebe57; transform: translateY(-2px); }
+
+        .btn-tg { background: var(--tg-color); color: #fff; }
+        .btn-tg:hover { background: #0077b5; transform: translateY(-2px); }
+
+        .btn-map { background: var(--accent-red); color: #fff; border: 2px solid var(--accent-red); }
+        .btn-map:hover { background: transparent; color: var(--accent-red); transform: translateY(-2px); }
+        
+        .btn-vk { background: var(--vk-color); color: #fff; min-width: 280px;}
+        .btn-vk:hover { background: #0066dd; transform: translateY(-2px); }
+
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        radial-gradient(circle at center, #2c2c2c 0%, #000000 100%);
+            position: relative;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0; left: 0; right: 0; bottom: 0;
+            background: repeating-linear-gradient(
+                45deg,
+                transparent,
+                transparent 10px,
+                rgba(211, 47, 47, 0.05) 10px,
+                rgba(211, 47, 47, 0.05) 20px
+            );
+            z-index: 0;
+        }
+
+        .hero-content {
+            z-index: 1;
+            max-width: 800px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+        
+        .hero h1 span { color: var(--accent-red); }
+
+        .hero-subtitle {
+            font-size: 1.2rem;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            font-weight: 400;
+        }
+
+        .hero-subtitle strong { color: #fff; }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .hero-address {
+            margin-top: 20px;
+            font-size: 0.9rem;
+            color: #888;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .service-card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border-left: 3px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            border-left: 3px solid var(--accent-red);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .service-card.premium {
+            background: linear-gradient(135deg, #1e1e1e 0%, #2a1a1a 100%);
+            border: 1px solid rgba(211, 47, 47, 0.3);
+        }
+        
+        .badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--accent-red);
+            color: white;
+            font-size: 0.7rem;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-weight: bold;
+        }
+
+        .portfolio { background: #0f0f0f; text-align: center; }
+        
+        .portfolio-text {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: var(--text-secondary);
+        }
+
+        .reviews-container {
+            width: 100%;
+            height: 500px;
+            overflow: hidden;
+            border-radius: 10px;
+            border: 1px solid #333;
+            margin-bottom: 20px;
+        }
+        
+        .reviews-container iframe { width: 100%; height: 100%; border: none; }
+
+        .reviews-link {
+            text-align: center;
+            display: block;
+            color: var(--text-secondary);
+            text-decoration: underline;
+        }
+
+        /* Блоки Почему нас и Цены */
+        .why-grid, .prices-grid {
+            display: grid;
+            gap: 20px;
+        }
+        .why-grid { grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+        .prices-grid { grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+
+        .why-card, .price-card {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #252525;
+        }
+
+        .why-card h3, .price-card h3 { font-size: 1.1rem; margin-bottom: 10px; color: #fff; }
+        .why-card p, .price-card p { font-size: 0.9rem; color: var(--text-secondary); }
+
+        .price-card .price {
+            font-weight: 700;
+            color: var(--accent-red);
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+
+        footer {
+            background: #0a0a0a;
+            padding: 50px 0;
+            border-top: 1px solid #222;
+        }
+
+        .footer-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+
+        .contact-card { display: flex; align-items: flex-start; gap: 15px; }
+        
+        .icon-box {
+            width: 40px;
+            height: 40px;
+            background: #222;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--accent-red);
+            flex-shrink: 0;
+        }
+
+        .contact-info h4 { font-size: 0.9rem; color: #888; margin-bottom: 5px; }
+        .contact-info div, .contact-info a { font-size: 1rem; font-weight: 600; color: #fff; }
+
+        .social-links-footer { margin-top: 10px; display: flex; gap: 15px; }
+
+        @media (max-width: 768px) {
+            h2 { font-size: 1.8rem; }
+            .hero h1 { font-size: 1.8rem; }
+            .hero-subtitle { font-size: 1rem; }
+            .btn { width: 100%; margin-bottom: 10px; }
+            .hero-buttons { flex-direction: column; gap: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="container hero-content fade-in">
+            <h1>Профессиональная покраска и кузовной ремонт <br><span>автомобилей в Камышине</span></h1>
+            <p class="hero-subtitle">
+                <strong>Работаю только по заводской технологии.</strong><br>
+                Пескоструй, эпоксидный грунт, карбон, распыляемый герметик — без халтуры и экономии на материалах.
+            </p>
+            
+            <div class="hero-buttons">
+                <a href="https://wa.me/79377119511" class="btn btn-wa" target="_blank">Написать в WhatsApp</a>
+                <a href="https://t.me/avtomalar34" class="btn btn-tg" target="_blank">Написать в Telegram</a>
+                <a href="https://yandex.ru/maps/org/avtomalyar_34/206676224936" class="btn btn-map" target="_blank">Построить маршрут</a>
+            </div>
+
+            <div class="hero-address">
+                <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+                Камышин, ул. Комсомольская 47А
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" id="services">
+        <div class="container">
+            <h2 class="fade-in">Наши <span>Услуги</span></h2>
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <h3>Покраска кузова</h3>
+                    <p>Полная покраска автомобиля с соблюдением всех технологических этапов.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Локальная покраска</h3>
+                    <p>Ремонт отдельных элементов с аккуратным переходом и попаданием в цвет.</p>
+                </div>
+                <div class="service-card premium fade-in">
+                    <div class="badge">PREMIUM</div>
+                    <h3>Покраска под толщиномер</h3>
+                    <p>Восстановление ЛКП с минимальной шпаклёвкой и толщиной слоёв близкой к заводской.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Ремонт бамперов</h3>
+                    <p>Пайка пластика, восстановление геометрии и креплений, последующая покраска.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Рихтовка</h3>
+                    <p>Восстановление геометрии кузовных деталей споттером и ручной рихтовкой.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Замена порогов</h3>
+                    <p>Переварка порогов с обработкой скрытых полостей и нанесением герметика.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Сварочные работы</h3>
+                    <p>Кузовная сварка, усиление, восстановление проблемных зон.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Пескоструй + Эпоксид</h3>
+                    <p>Глубокая очистка металла и надежная консервация эпоксидным грунтом.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Полировка кузова</h3>
+                    <p>Устранение шагрени, царапин, соринок и потеков. Зеркальный блеск.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Ремонт фар</h3>
+                    <p>Восстановление прозрачности, шлифовка и лакирование оптики.</p>
+                </div>
+                <div class="service-card fade-in">
+                    <h3>Антикор</h3>
+                    <p>Обработка днища и скрытых полостей качественными антикоррозийными составами.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container">
+            <h2 class="fade-in">Почему выбирают <span>Автомаляр-34</span></h2>
+            <div class="why-grid">
+                <div class="why-card fade-in">
+                    <h3>Честная технология</h3>
+                    <p>Пескоструй, эпоксидный грунт, углеволокно, акрил. Без "косметики" и скрытой халтуры.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <h3>Не экономлю на материалах</h3>
+                    <p>Работаю как для себя: премиальные материалы, проверенные бренды, соблюдение слоёв.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <h3>Гарантия и документы</h3>
+                    <p>Официально, с чеками и договорами. Гарантия на работы — до 6 месяцев.</p>
+                </div>
+                <div class="why-card fade-in">
+                    <h3>Исправляю чужую "экономию"</h3>
+                    <p>Переделываю после дешёвой покраски. Делаю так, чтобы к вопросу не возвращаться.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding" style="background:#101010;">
+        <div class="container">
+            <h2 class="fade-in">Ориентировочные <span>Цены</span></h2>
+            <div class="prices-grid">
+                <div class="price-card fade-in">
+                    <h3>Покраска детали (крыло / дверь)</h3>
+                    <div class="price">от 15 000 ₽</div>
+                    <p>С подготовкой, грунтом и нанесением лака.</p>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Покраска капота / крыши</h3>
+                    <div class="price">от 25 000 ₽</div>
+                    <p>С соблюдением технологии и ровным блеском.</p>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Полная покраска седана</h3>
+                    <div class="price">от 150 000 ₽</div>
+                    <p>С разборкой, подготовкой и антикоробработкой.</p>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Полная покраска кроссовера</h3>
+                    <div class="price">от 200 000 ₽</div>
+                    <p>Полный цикл работ, материалы премиум-класса.</p>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Ремонт бампера</h3>
+                    <div class="price">от 15 000 ₽</div>
+                    <p>Пайка, восстановление формы и покраска.</p>
+                </div>
+                <div class="price-card fade-in">
+                    <h3>Антикор днища и порогов</h3>
+                    <div class="price">от 10 000 ₽</div>
+                    <p>С очисткой, обработкой и нанесением защиты.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding portfolio">
+        <div class="container fade-in">
+            <h2>Наши <span>Работы</span></h2>
+            <p class="portfolio-text">Реальные фото автомобилей ДО и ПОСЛЕ — смотрите в нашей группе ВКонтакте</p>
+            <a href="https://vk.com/avtomalar34" class="btn btn-vk" target="_blank">Перейти в группу ВК</a>
+        </div>
+    </section>
+
+    <section class="section-padding">
+        <div class="container fade-in">
+            <h2>Отзывы <span>Клиентов</span></h2>
+            <div class="reviews-container">
+                <iframe src="https://yandex.ru/map-widget/v1/?org_id=206676224936&view=reviews"></iframe>
+            </div>
+            <a href="https://yandex.ru/maps/org/avtomalyar_34/206676224936/reviews/" target="_blank" class="reviews-link">Смотреть все отзывы на Яндекс.Картах</a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="contact-card">
+                    <div class="icon-box"><svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.568 17.568 0 0 0 4.168 6.608 17.569 17.569 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.678.678 0 0 0-.58-.122l-2.19.547a1.745 1.745 0 0 1-1.657-.459L5.482 8.062a1.745 1.745 0 0 1-.46-1.657l.548-2.19a.678.678 0 0 0-.122-.58L3.654 1.328z"/></svg></div>
+                    <div class="contact-info">
+                        <h4>Телефон</h4>
+                        <a href="tel:+79377119511">+7 937 711-95-11</a>
+                        <div class="social-links-footer">
+                            <a href="https://wa.me/79377119511" style="color:var(--wa-color)">WA</a>
+                            <a href="https://t.me/avtomalar34" style="color:var(--tg-color)">TG</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon-box"><svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10zm0-7a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg></div>
+                    <div class="contact-info">
+                        <h4>Адрес</h4>
+                        <div>Камышин, <br>ул. Комсомольская 47А</div>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="icon-box"><svg width="20" height="20" fill="currentColor" viewBox="0 0 16 16"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/></svg></div>
+                    <div class="contact-info">
+                        <h4>Режим работы</h4>
+                        <div>Пн–Сб, 09:00–18:00</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+            document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
